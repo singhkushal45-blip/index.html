@@ -1,0 +1,126 @@
+export const receipts = [
+  {
+    id: "DCS-RCPT-0001",
+    customer: "Kushal Singh",
+    item: "Employees ID (Demo)",
+    qty: 1,
+    amount: 600,
+    date: "2025-05-08 10:21 AM",
+    paymentMethod: "UPI",
+    status: "Paid"
+  },
+
+  {
+    id: "DCS-RCPT-0008",
+    customer: "Kushal Singh",
+    item: "Employees ID (Demo)",
+    qty: 1,
+    amount: 600,
+    date: "2026-05-28 10:46 PM",
+    paymentMethod: "UPI",
+    status: "Paid"
+  },
+
+  {
+    id: "DCS-RCPT-0009",
+    customer: "Kushal Singh",
+    item: "Employees ID (Demo)",
+    qty: 1,
+    amount: 600,
+    date: "2026-05-29 01:23 AM",
+    paymentMethod: "UPI",
+    status: "Paid"
+  },
+
+  {
+    id: "DCS-RCPT-0010",
+    customer: "Kushal Singh",
+    item: "Employees ID (Demo)",
+    qty: 1,
+    amount: 600,
+    date: "2026-06-02 09:54 PM",
+    paymentMethod: "UPI",
+    status: "Paid"
+  },
+
+  {
+    id: "DCS-RCPT-0011",
+    customer: "Kushal Singh",
+    item: "Employees ID (Demo)",
+    qty: 1,
+    amount: 600,
+    date: "2026-06-02 10:33 PM",
+    paymentMethod: "UPI",
+    status: "Paid"
+  },
+
+  {
+    id: "DCS-RCPT-0012",
+    customer: "Kushal Singh",
+    item: "Employees ID (Demo)",
+    qty: 1,
+    amount: 600,
+    date: "2026-06-04 10:22 PM",
+    paymentMethod: "UPI",
+    status: "Paid"
+  },
+
+  {
+    id: "DCS-RCPT-0013",
+    customer: "Kushal Singh",
+    item: "Android Development Demo Package",
+    qty: 1,
+    amount: 3674,
+    date: "2026-06-04 11:38 PM",
+    paymentMethod: "UPI",
+    status: "Paid"
+  },
+
+  {
+    id: "DCS-RCPT-0014",
+    customer: "Kushal Singh",
+    item: "Employees ID (Demo)",
+    qty: 1,
+    amount: 600,
+    date: "2026-06-05 11:46 AM",
+    paymentMethod: "UPI",
+    status: "Paid"
+  }
+];
+
+<div className="bg-white rounded-3xl shadow-lg p-6">
+  <div className="flex justify-between items-center">
+    <h2 className="font-bold text-2xl">Receipt</h2>
+
+    <span className="bg-green-100 text-green-700 px-4 py-1 rounded-full">
+      Paid
+    </span>
+  </div>
+
+  <div className="mt-4">
+    <p className="text-indigo-600 font-semibold">
+      {receipt.id}
+    </p>
+
+    <p>{receipt.date}</p>
+
+    <p className="mt-4">
+      Billed To:
+      <br />
+      <strong>{receipt.customer}</strong>
+    </p>
+  </div>
+
+  <div className="bg-slate-50 rounded-xl p-4 mt-5">
+    <p>{receipt.item}</p>
+    <p>Quantity: {receipt.qty}</p>
+    <p>₹{receipt.amount}</p>
+  </div>
+
+  <div className="mt-4 border-t pt-4">
+    <div className="flex justify-between">
+      <span>Total</span>
+      <strong>₹{receipt.amount}</strong>
+    </div>
+  </div>
+</div>
